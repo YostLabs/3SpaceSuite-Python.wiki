@@ -40,6 +40,8 @@ Sphere calibration computes the matrix and bias for only the magnetometer. Its p
 
 To start the calibration, press **Sphere Calibration**. A window will popup containing red, green, and blue arrows representing the sensor's axes, and an orange and yellow arrow to assist in point gathering. By rotating the sensor around, data points will be gathered to compute the calibration. 
 
+![](https://raw.githubusercontent.com/YostLabs/3SpaceSuite-Python/main/docs/assets/gifs/SphereCalib.gif)
+
 There are 2 values listed at the bottom of the window: 
 * Samples: Represents the number of points gathered for computing the calibration. 
    * Higher samples is better. 
@@ -55,4 +57,8 @@ The minimum recommended gathered values are 400 samples and <= 20 sparsity. For 
 Once you have gathered a satisfactory collection of samples, press **Finish** and the calibration will be computed and applied to the magnetometer. Make sure to press **Commit Settings** in the settings tab to save the results across power cycle once done.
 
 ## Gyro Calibration
-Gyro calibration 
+Gyro calibration produces the bias for the sensor's gyroscope component. If your sensor is constantly rotating even while not moving, it could be due to an incorrect gyro bias. To calibrate, rest the sensor on a still surface and press the **Auto Calibrate Gyros** button. The sensors LED will blink on and off until the process is complete. Once the LED is no longer blinking off it is complete and can be moved.
+
+Make sure to press **Commit Settings** in the settings tab to save the results across power cycle once done.
+
+**Note:** At the time of writing, the **Auto Calibrate Gyros** button is in the Orientation tab instead of the Calibration tab, but is planned to be moved. Additional UI feedback to indicate when the calibration is done will also be added at that time.
