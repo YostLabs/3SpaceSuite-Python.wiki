@@ -4,6 +4,27 @@ The default values for these are:\
 $`matrix=\begin{bmatrix}1&0&0 \\0&1&0\\0&0&1\end{bmatrix}`$\
 $`bias=\begin{bmatrix}0&0&0\end{bmatrix}`$
 
+These values are then used to compute the corrected data from the raw data. The corrected data is computed via:\
+$`\textit{corrected} =
+\begin{bmatrix}
+m_0 & m_1 & m_2 \\
+m_3 & m_4 & m_5 \\
+m_6 & m_7 & m_8
+\end{bmatrix}
+\left(
+\begin{bmatrix}
+b_0 \\
+b_1 \\
+b_2
+\end{bmatrix}
++
+\begin{bmatrix}
+X_{\text{raw}} \\
+Y_{\text{raw}} \\
+Z_{\text{raw}}
+\end{bmatrix}
+\right)`$
+
 ### General Calibration Information
 When calibrating the magnetometer, for best results, make sure your sensor is positioned at least 6 inches away from objects with magnetic properties that may cause interference. An example of objects that may cause this include:
 * Items containing steel/iron
