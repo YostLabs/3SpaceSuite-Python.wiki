@@ -40,7 +40,7 @@ When calibrating the magnetometer, for best results, make sure your sensor is po
 
 <small>**Note:** Paramagnetic materials, such as aluminum, are generally fine to be nearby when calibrating.</small>
 
-If the object you are going to mount the sensor to something that is magnetic, then you should instead calibrate the magnetometer while it is mounted to that object, while still avoiding other sources of interference. If doing this, we suggest first running a gradient descent calibration before mounting to calibrate the accelerometer, then mounting the sensor, and finally running a sphere calibration to more easily calibrate the magnetometer.
+If the object you are going to mount the sensor to is magnetic, then you should instead calibrate the magnetometer while it is mounted to that object, while still avoiding other sources of interference. If doing this, we suggest first running a gradient descent calibration before mounting to calibrate the accelerometer, then mounting the sensor, and finally running a sphere calibration to more easily calibrate the magnetometer.
 
 For optimal accuracy, the mag may need recalibrated depending on location if the magnetic field is significantly different from where it was calibrated. The gyro and accelerometer do not need recalibrated in different locations.
 
